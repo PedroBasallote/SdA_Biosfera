@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202603161950167Q3KCT</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260316195016WX6PAW</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA - La Biosfera</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Pedro Basallote</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje dirigida al alumnado de 1º de ESO para la materia de Biología y Geología. Se centra en el estudio de la Biosfera. A lo largo de varias actividades, el alumnado trabajará para comprender cómo se organiza la vida en la Tierra. Como producto final, el alumnado elaborará un portfolio sobre diferentes células del cuerpo humano, en la que cada pareja investigará un tipo de célula y presentará sus características principales mediante texto, imágenes y una breve exposición oral al resto de la clase.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1773686773657</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mmtjb5gx-6bgfsklkv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5gx-6bgfsklkv</odePageId>
+      <odeBlockId>block-1773424755384-nft0emozx</odeBlockId>
+      <blockName>¿De qué trata esta situación de aprendizaje (SdA)?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5gx-6bgfsklkv</odePageId>
+          <odeBlockId>block-1773424755384-nft0emozx</odeBlockId>
+          <odeIdeviceId>idevice-1773424755379-9tnckt4vg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Consulta la siguiente presentación para conocer la temática de esta situación de aprendizaje y la importancia que tiene en el aprendizaje del alumnado. También podrás conocer sus principales objetivos y su temporalización.</p>
+<p><a href="https://www.canva.com/design/DAHDemNueVA/9Mkl_e_8Vs38CqHWdzZG7w/edit?utm_content=DAHDemNueVA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">https://www.canva.com/design/DAHDemNueVA/9Mkl_e_8Vs38CqHWdzZG7w/edit?utm_content=DAHDemNueVA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>
+<p><img src="{{context_path}}/content/resources/herbert2512-spreewald-2749217_1280.jpg" width="1280" height="720" alt="La vida en un bosque" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773424755379-9tnckt4vg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Consulta la siguiente presentación para conocer la temática de esta situación de aprendizaje y la importancia que tiene en el aprendizaje del alumnado. También podrás conocer sus principales objetivos y su temporalización.</p>\n<p><a href=\"https://www.canva.com/design/DAHDemNueVA/9Mkl_e_8Vs38CqHWdzZG7w/edit?utm_content=DAHDemNueVA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton\">https://www.canva.com/design/DAHDemNueVA/9Mkl_e_8Vs38CqHWdzZG7w/edit?utm_content=DAHDemNueVA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>\n<p><img src=\"{{context_path}}/content/resources/herbert2512-spreewald-2749217_1280.jpg\" width=\"1280\" height=\"720\" alt=\"La vida en un bosque\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5gy-vgor1nokl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5gy-vgor1nokl</odePageId>
+      <odeBlockId>block-1773425848672-yswn2k8qg</odeBlockId>
+      <blockName>¿Cómo me protejo en internet?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5gy-vgor1nokl</odePageId>
+          <odeBlockId>block-1773425848672-yswn2k8qg</odeBlockId>
+          <odeIdeviceId>idevice-1773425848671-m4qaw79x7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Hoy en día utilizamos internet casi a diario para buscar información y comunicarnos. En el ámbito académico, es frecuente utilizar internet para la realización de trabajo. Al igual que ocurre en la vida real, también es importante saber cómo proteger nuestra información personal y actuar con responsabilidad cuando estamos navegando por la red.</p>
+<p style="text-align: justify;">En este apartado se plantean algunos consejos sencillos para navegar por internet de forma segura, cuidar tu identidad digital y respetar la privacidad de los demás. </p>
+<p style="text-align: justify;">Se plantea una infografía, que puede enviarse al alumnado, para conocer algunos de esos consejos:</p>
+<p style="text-align: justify;"><a href="https://www.canva.com/design/DAHDiNC5LeI/UUKsTXfrjWEZzgDaIyZWIA/edit?utm_content=DAHDiNC5LeI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">https://www.canva.com/design/DAHDiNC5LeI/UUKsTXfrjWEZzgDaIyZWIA/edit?utm_content=DAHDiNC5LeI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>
+<figure class="exe-figure" style="width: 1280px;"><img src="{{context_path}}/content/resources/katielwhite91-ransomware-3998798_1280.jpg" width="1280" height="672" alt="Seguridad en internet" style="display: block; margin-left: auto; margin-right: auto;" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><span class="custom-license">Pixabay Content License</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773425848671-m4qaw79x7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Hoy en día utilizamos internet casi a diario para buscar información y comunicarnos. En el ámbito académico, es frecuente utilizar internet para la realización de trabajo. Al igual que ocurre en la vida real, también es importante saber cómo proteger nuestra información personal y actuar con responsabilidad cuando estamos navegando por la red.</p>\n<p style=\"text-align: justify;\">En este apartado se plantean algunos consejos sencillos para navegar por internet de forma segura, cuidar tu identidad digital y respetar la privacidad de los demás. </p>\n<p style=\"text-align: justify;\">Se plantea una infografía, que puede enviarse al alumnado, para conocer algunos de esos consejos:</p>\n<p style=\"text-align: justify;\"><a href=\"https://www.canva.com/design/DAHDiNC5LeI/UUKsTXfrjWEZzgDaIyZWIA/edit?utm_content=DAHDiNC5LeI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton\">https://www.canva.com/design/DAHDiNC5LeI/UUKsTXfrjWEZzgDaIyZWIA/edit?utm_content=DAHDiNC5LeI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>\n<figure class=\"exe-figure\" style=\"width: 1280px;\"><img src=\"{{context_path}}/content/resources/katielwhite91-ransomware-3998798_1280.jpg\" width=\"1280\" height=\"672\" alt=\"Seguridad en internet\" style=\"display: block; margin-left: auto; margin-right: auto;\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Pixabay Content License</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5gz-48v6pp8uj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5gz-48v6pp8uj</odePageId>
+      <odeBlockId>block-1773426606901-ryumfqyn0</odeBlockId>
+      <blockName>¿Cuál será el proyecto final de esta SdA?</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5gz-48v6pp8uj</odePageId>
+          <odeBlockId>block-1773426606901-ryumfqyn0</odeBlockId>
+          <odeIdeviceId>idevice-1773426606900-xi1kfm4hx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para el producto final se plantea la elaboración de un portfolio colaborativo sobre la morfología de distintas células del cuerpo humano. Para ello, se utilizará Canva como herramienta principal.</p>
+<p style="text-align: justify;">Cada pareja de alumnos se encargará de investigar un tipo de célula y diseñar una sección de la revista donde se explique las características principales, curiosidades y función en el organismo y se añada alguna imagen o esquema que ayude a entender mejor la forma de la célula asignada a la pareja.</p>
+<p style="text-align: justify;">Se empleará Canva porque es una herramienta muy sencilla de utilizar. La plataforma es bastante intuitiva y permite integrar texto, imágenes y elementos visuales de una forma bastante clara y trabajar con plantillas ya creadas. También, se puede trabajar fácilmente de forma colaborativa, algo que encaja bien con la actividad, ya que el trabajo se realizará por parejas.</p>
+<p style="text-align: justify;">Se podrá emplear ordenadores portátiles (o se acudirá al aula de informática si está libre) y acceso a internet en el aula. Al ser una herramienta online, no es necesario instalar ningún programa, lo que facilita mucho su uso.</p>
+<p style="text-align: justify;">Utilizar este tipo de herramientas ayuda a que desarrolles habilidades digitales básicas, como buscar información, organizarla y presentarla de forma clara. De esta manera, no solo se trabajan los conocimientos sobre Biología y Geología, sino también competencias relacionadas con el uso responsable de la tecnología.</p>
+<figure class="exe-figure" style="width: 1280px;"><img src="{{context_path}}/content/resources/squirrelmonkey-human-cell-6546023_1280.jpg" width="1280" height="720" alt="Célula eucariota animal y sus orgánulos" style="display: block; margin-left: auto; margin-right: auto;" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><span class="custom-license">Pixabay Content License</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773426606900-xi1kfm4hx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para el producto final se plantea la elaboración de un portfolio colaborativo sobre la morfología de distintas células del cuerpo humano. Para ello, se utilizará Canva como herramienta principal.</p>\n<p style=\"text-align: justify;\">Cada pareja de alumnos se encargará de investigar un tipo de célula y diseñar una sección de la revista donde se explique las características principales, curiosidades y función en el organismo y se añada alguna imagen o esquema que ayude a entender mejor la forma de la célula asignada a la pareja.</p>\n<p style=\"text-align: justify;\">Se empleará Canva porque es una herramienta muy sencilla de utilizar. La plataforma es bastante intuitiva y permite integrar texto, imágenes y elementos visuales de una forma bastante clara y trabajar con plantillas ya creadas. También, se puede trabajar fácilmente de forma colaborativa, algo que encaja bien con la actividad, ya que el trabajo se realizará por parejas.</p>\n<p style=\"text-align: justify;\">Se podrá emplear ordenadores portátiles (o se acudirá al aula de informática si está libre) y acceso a internet en el aula. Al ser una herramienta online, no es necesario instalar ningún programa, lo que facilita mucho su uso.</p>\n<p style=\"text-align: justify;\">Utilizar este tipo de herramientas ayuda a que desarrolles habilidades digitales básicas, como buscar información, organizarla y presentarla de forma clara. De esta manera, no solo se trabajan los conocimientos sobre Biología y Geología, sino también competencias relacionadas con el uso responsable de la tecnología.</p>\n<figure class=\"exe-figure\" style=\"width: 1280px;\"><img src=\"{{context_path}}/content/resources/squirrelmonkey-human-cell-6546023_1280.jpg\" width=\"1280\" height=\"720\" alt=\"Célula eucariota animal y sus orgánulos\" style=\"display: block; margin-left: auto; margin-right: auto;\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Pixabay Content License</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5gz-d0x2nkuxs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5gz-d0x2nkuxs</odePageId>
+      <odeBlockId>block-1773427389829-k5gq3c5pt</odeBlockId>
+      <blockName>¿Dónde puedo consultar información?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5gz-d0x2nkuxs</odePageId>
+          <odeBlockId>block-1773427389829-k5gq3c5pt</odeBlockId>
+          <odeIdeviceId>idevice-1773427389828-pht83vhcl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Antes de empezar un proyecto, hay que consultar información para saber que recursos podemos utilizar para realizarlo. Hoy en día hay muchísima en internet, pero no toda es igual de útil o fácil de entender. Por eso, una parte importante del trabajo es seleccionar materiales que sean claros, fiables y adecuados para vuestro nivel.</p>
+<p style="text-align: justify;">En este caso, vamos a trabajar una situación de aprendizaje sobre la Biosfera, donde también realizaremos un proyecto sobre la morfología celular. Como material de apoyo para el alumnado se pueden emplear diferentes recursos que explican qué es una célula, cuáles son sus partes y qué tipos de células existen en el cuerpo humano. Por ejemplo, vídeos cortos, esquemas sencillos y páginas web fáciles de entender, para aprender de forma más clara y no perderse entre demasiada información o textos muy complicados.</p>
+<p style="text-align: justify;">Estos recursos están organizados en un mismo sitio para que resulte más fácil encontrarlos cuando el alumnado los necesite. Así se podrán consultar mientras se trabaja en el proyecto o cuando surja alguna duda.</p>
+<p style="text-align: justify;">Si en algún momento algo no se entiende bien o el alumnado necesita más ayuda sobre algún tema, se podrá buscar nuevos recursos que ayuden a una mejor comprensión.</p>
+<p style="text-align: justify;">A continuación se adjuntan dos recopilaciones de recursos que pueden servir durante el proyecto:</p>
+<p style="text-align: justify;">Recursos para realizar el proyecto del portfolio celular:<br /><a href="https://padlet.com/pbasseg282/el-portfolio-celular-kd5zlm3ti5sm03ef">https://padlet.com/pbasseg282/el-portfolio-celular-kd5zlm3ti5sm03ef</a><br /></p>
+<p style="text-align: justify;">Herramientas y aplicaciones que utilizamos los docentes para trabajar en clase:<br /><a href="https://www.symbaloo.com/shared/AAAAB9kTnlIAA42AShTmIw==">https://www.symbaloo.com/shared/AAAAB9kTnlIAA42AShTmIw==</a><br /></p>
+<figure class="exe-figure" style="width: 1280px;"><img src="{{context_path}}/content/resources/wokandapix-search-2041815_1280.jpg" width="1280" height="853" alt="Search usando piezas del juego Scrabble" style="display: block; margin-left: auto; margin-right: auto;" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><span class="custom-license">Pixabay </span></span>Content <span class="custom-license">License</span><span class="sep">)</span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773427389828-pht83vhcl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Antes de empezar un proyecto, hay que consultar información para saber que recursos podemos utilizar para realizarlo. Hoy en día hay muchísima en internet, pero no toda es igual de útil o fácil de entender. Por eso, una parte importante del trabajo es seleccionar materiales que sean claros, fiables y adecuados para vuestro nivel.</p>\n<p style=\"text-align: justify;\">En este caso, vamos a trabajar una situación de aprendizaje sobre la Biosfera, donde también realizaremos un proyecto sobre la morfología celular. Como material de apoyo para el alumnado se pueden emplear diferentes recursos que explican qué es una célula, cuáles son sus partes y qué tipos de células existen en el cuerpo humano. Por ejemplo, vídeos cortos, esquemas sencillos y páginas web fáciles de entender, para aprender de forma más clara y no perderse entre demasiada información o textos muy complicados.</p>\n<p style=\"text-align: justify;\">Estos recursos están organizados en un mismo sitio para que resulte más fácil encontrarlos cuando el alumnado los necesite. Así se podrán consultar mientras se trabaja en el proyecto o cuando surja alguna duda.</p>\n<p style=\"text-align: justify;\">Si en algún momento algo no se entiende bien o el alumnado necesita más ayuda sobre algún tema, se podrá buscar nuevos recursos que ayuden a una mejor comprensión.</p>\n<p style=\"text-align: justify;\">A continuación se adjuntan dos recopilaciones de recursos que pueden servir durante el proyecto:</p>\n<p style=\"text-align: justify;\">Recursos para realizar el proyecto del portfolio celular:<br /><a href=\"https://padlet.com/pbasseg282/el-portfolio-celular-kd5zlm3ti5sm03ef\">https://padlet.com/pbasseg282/el-portfolio-celular-kd5zlm3ti5sm03ef</a><br /></p>\n<p style=\"text-align: justify;\">Herramientas y aplicaciones que utilizamos los docentes para trabajar en clase:<br /><a href=\"https://www.symbaloo.com/shared/AAAAB9kTnlIAA42AShTmIw==\">https://www.symbaloo.com/shared/AAAAB9kTnlIAA42AShTmIw==</a><br /></p>\n<figure class=\"exe-figure\" style=\"width: 1280px;\"><img src=\"{{context_path}}/content/resources/wokandapix-search-2041815_1280.jpg\" width=\"1280\" height=\"853\" alt=\"Search usando piezas del juego Scrabble\" style=\"display: block; margin-left: auto; margin-right: auto;\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Pixabay </span></span>Content <span class=\"custom-license\">License</span><span class=\"sep\">)</span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5h0-5bjp7hee0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización general</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización general</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización general</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5h0-5bjp7hee0</odePageId>
+      <odeBlockId>block-1773427761656-ijgrfqavn</odeBlockId>
+      <blockName>¿Cómo se organiza esta SdA?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5h0-5bjp7hee0</odePageId>
+          <odeBlockId>block-1773427761656-ijgrfqavn</odeBlockId>
+          <odeIdeviceId>idevice-1773427761655-z0w2uzfit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En el siguiente enlace podrás consultar una línea temporal a modo de resumen de la situación de aprendizaje. En ella podrás ver las tareas que se realizarán, la organización temporal, los agrupamientos, las herramientas que se utilizarán, los espacios, y los recursos técnicos.</p>
+<p style="text-align: justify;"><a href="https://www.canva.com/design/DAHDpXl0hXE/ltkSM_dMXuCRYX-_kFzbiw/edit?utm_content=DAHDpXl0hXE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">https://www.canva.com/design/DAHDpXl0hXE/ltkSM_dMXuCRYX-_kFzbiw/edit?utm_content=DAHDpXl0hXE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>
+<figure class="exe-figure" style="width: 1280px;"><img src="{{context_path}}/content/resources/11066063-tasks-4026398_1280.jpg" width="1280" height="848" alt="To Do" style="display: block; margin-left: auto; margin-right: auto;" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><span class="custom-license">Pixabay Content License</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773427761655-z0w2uzfit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En el siguiente enlace podrás consultar una línea temporal a modo de resumen de la situación de aprendizaje. En ella podrás ver las tareas que se realizarán, la organización temporal, los agrupamientos, las herramientas que se utilizarán, los espacios, y los recursos técnicos.</p>\n<p style=\"text-align: justify;\"><a href=\"https://www.canva.com/design/DAHDpXl0hXE/ltkSM_dMXuCRYX-_kFzbiw/edit?utm_content=DAHDpXl0hXE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton\">https://www.canva.com/design/DAHDpXl0hXE/ltkSM_dMXuCRYX-_kFzbiw/edit?utm_content=DAHDpXl0hXE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton</a></p>\n<figure class=\"exe-figure\" style=\"width: 1280px;\"><img src=\"{{context_path}}/content/resources/11066063-tasks-4026398_1280.jpg\" width=\"1280\" height=\"848\" alt=\"To Do\" style=\"display: block; margin-left: auto; margin-right: auto;\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Pixabay Content License</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5h0-in8u4q1rg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5h0-in8u4q1rg</odePageId>
+      <odeBlockId>block-1773428484378-m81b4wtp2</odeBlockId>
+      <blockName>¿Cuál es la estructura de esta SdA?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5h0-in8u4q1rg</odePageId>
+          <odeBlockId>block-1773428484378-m81b4wtp2</odeBlockId>
+          <odeIdeviceId>idevice-1773428484377-5i2mtfnxh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Esta situación de aprendizaje está diseñada para el alumnado de <strong>1º de ESO </strong>para la materia de <strong>Biología y Geología</strong> y se centra en el estudio de la Biosfera. A lo largo de la secuencia de actividades, el alumnado irá conociendo cómo se organiza la vida en el planeta Tierra.</p>
+<p style="text-align: justify;">La SdA culmina con la elaboración de un portfolio. El alumnado, trabajando por parejas, investigará un tipo de célula del cuerpo humano y presentará la información de forma clara y visual, incluyendo también una breve exposición oral para compartir su trabajo con el resto de la clase.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">Durante el desarrollo de la situación de aprendizaje se plantean diferentes tareas y actividades. Éstas permiten trabajar distintos <strong>criterios de evaluación</strong> de la materia, los cuales se pueden consultar en el siguiente enlace:</p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/1Rp1lbSqFBt6LJkvqs39eCoREqWgYinWL66CYbqM-q_4/edit?usp=sharing">https://docs.google.com/document/d/1Rp1lbSqFBt6LJkvqs39eCoREqWgYinWL66CYbqM-q_4/edit?usp=sharing</a></p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">Las <strong>competencias específicas </strong>que se van a desarrollar gracias a esta SdA son:</p>
+<p style="text-align: justify;">1. Interpretar y transmitir información y datos científicos, argumentando sobre ellos y utilizando diferentes formatos, para analizar conceptos y procesos de las ciencias biológicas y geológicas.</p>
+<p style="text-align: justify;">2. Identificar, localizar y seleccionar información, contrastando su veracidad, organizándose y evaluándola críticamente, para resolver preguntas relacionadas con las ciencias biológicas y geológicas.</p>
+<p style="text-align: justify;">3. Planificar y desarrollar proyectos de investigación, siguiendo los pasos de las metodologías científicas y cooperando cuando sea necesario, para indagar en aspectos relacionados con las ciencias geológicas y biológicas.</p>
+<p style="text-align: justify;">6. Analizar los elementos de un paisaje concreto valorándolo como patrimonio natural y utilizando conocimientos sobre geología y ciencias de la Tierra para explicar su historia geológica, proponer acciones encaminadas a su protección e identificar posibles riesgos naturales.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">Además de los conocimientos propios de la materia, también se favorece el desarrollo de <strong>competencias clave</strong> como la competencia en comunicación lingüística (CCL), al redactar la información y hacer la exposición oral; la competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM), al trabajar con contenidos sobre Biología y Matemáticas; la competencia digital (CD), al usar herramientas digitales como Canva y realizar búsqueda de información en internet; la competencia personal, social y de aprender a aprender (CPSAA), al trabajar en pareja y organizar el propio aprendizaje; y la competencia emprendedora (CE), al diseñar y presentar el producto final del proyecto.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">También se trabajarán una serie de <strong>temas transversales</strong> como la educación para la salud, la educación ambiental, la educación moral y cívica, la educación para la igualdad de oportunidades y la educación para la paz.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><em><strong>Recomendaciones para el desarrollo de esta SdA</strong></em></p>
+<p style="text-align: justify;">- Organizar el trabajo en parejas, de manera que el alumnado pueda apoyarse mutuamente durante el proceso de investigación y elaboración del portfolio.</p>
+<p style="text-align: justify;">- Dedicar algunas sesiones previas a explicar cómo buscar información fiable en internet y cómo organizarla antes de elaborar el producto final. </p>
+<p style="text-align: justify;">- Realizar un seguimiento del trabajo durante todo el proceso, ofreciendo orientaciones y retroalimentación al alumnado antes de la entrega final del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773428484377-5i2mtfnxh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta situación de aprendizaje está diseñada para el alumnado de <strong>1º de ESO </strong>para la materia de <strong>Biología y Geología</strong> y se centra en el estudio de la Biosfera. A lo largo de la secuencia de actividades, el alumnado irá conociendo cómo se organiza la vida en el planeta Tierra.</p>\n<p style=\"text-align: justify;\">La SdA culmina con la elaboración de un portfolio. El alumnado, trabajando por parejas, investigará un tipo de célula del cuerpo humano y presentará la información de forma clara y visual, incluyendo también una breve exposición oral para compartir su trabajo con el resto de la clase.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">Durante el desarrollo de la situación de aprendizaje se plantean diferentes tareas y actividades. Éstas permiten trabajar distintos <strong>criterios de evaluación</strong> de la materia, los cuales se pueden consultar en el siguiente enlace:</p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/1Rp1lbSqFBt6LJkvqs39eCoREqWgYinWL66CYbqM-q_4/edit?usp=sharing\">https://docs.google.com/document/d/1Rp1lbSqFBt6LJkvqs39eCoREqWgYinWL66CYbqM-q_4/edit?usp=sharing</a></p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">Las <strong>competencias específicas </strong>que se van a desarrollar gracias a esta SdA son:</p>\n<p style=\"text-align: justify;\">1. Interpretar y transmitir información y datos científicos, argumentando sobre ellos y utilizando diferentes formatos, para analizar conceptos y procesos de las ciencias biológicas y geológicas.</p>\n<p style=\"text-align: justify;\">2. Identificar, localizar y seleccionar información, contrastando su veracidad, organizándose y evaluándola críticamente, para resolver preguntas relacionadas con las ciencias biológicas y geológicas.</p>\n<p style=\"text-align: justify;\">3. Planificar y desarrollar proyectos de investigación, siguiendo los pasos de las metodologías científicas y cooperando cuando sea necesario, para indagar en aspectos relacionados con las ciencias geológicas y biológicas.</p>\n<p style=\"text-align: justify;\">6. Analizar los elementos de un paisaje concreto valorándolo como patrimonio natural y utilizando conocimientos sobre geología y ciencias de la Tierra para explicar su historia geológica, proponer acciones encaminadas a su protección e identificar posibles riesgos naturales.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">Además de los conocimientos propios de la materia, también se favorece el desarrollo de <strong>competencias clave</strong> como la competencia en comunicación lingüística (CCL), al redactar la información y hacer la exposición oral; la competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM), al trabajar con contenidos sobre Biología y Matemáticas; la competencia digital (CD), al usar herramientas digitales como Canva y realizar búsqueda de información en internet; la competencia personal, social y de aprender a aprender (CPSAA), al trabajar en pareja y organizar el propio aprendizaje; y la competencia emprendedora (CE), al diseñar y presentar el producto final del proyecto.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">También se trabajarán una serie de <strong>temas transversales</strong> como la educación para la salud, la educación ambiental, la educación moral y cívica, la educación para la igualdad de oportunidades y la educación para la paz.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><em><strong>Recomendaciones para el desarrollo de esta SdA</strong></em></p>\n<p style=\"text-align: justify;\">- Organizar el trabajo en parejas, de manera que el alumnado pueda apoyarse mutuamente durante el proceso de investigación y elaboración del portfolio.</p>\n<p style=\"text-align: justify;\">- Dedicar algunas sesiones previas a explicar cómo buscar información fiable en internet y cómo organizarla antes de elaborar el producto final. </p>\n<p style=\"text-align: justify;\">- Realizar un seguimiento del trabajo durante todo el proceso, ofreciendo orientaciones y retroalimentación al alumnado antes de la entrega final del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5h0-o16oix48f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5h0-o16oix48f</odePageId>
+      <odeBlockId>block-1773429576719-rgx5qj4dg</odeBlockId>
+      <blockName>¿Cómo se va a evaluar?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5h0-o16oix48f</odePageId>
+          <odeBlockId>block-1773429576719-rgx5qj4dg</odeBlockId>
+          <odeIdeviceId>idevice-1773429576718-zsj9ohkhr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para evaluar el trabajo del alumnado a lo largo de esta situación de aprendizaje se utilizarán diferentes instrumentos de evaluación. La idea es poder valorar no solo el resultado final, sino también el proceso de aprendizaje que siguen durante las actividades. De esta forma se puede obtener una información más completa sobre cómo están comprendiendo los contenidos y qué aspectos necesitan mejorar, además de poder ofrecerles orientaciones que les ayuden a seguir avanzando.</p>
+<p style="text-align: justify;">A continuación se puede consultar dos instrumentos de evaluación que se van a emplear para evaluar al alumnado:</p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/15FoP-xKusEDdXyEwVHWpExKYodgFEKxNXITMXY_6pHE/edit?usp=sharing">https://docs.google.com/document/d/15FoP-xKusEDdXyEwVHWpExKYodgFEKxNXITMXY_6pHE/edit?usp=sharing</a></p>
+<figure class="exe-figure position-center" style="width: 1280px; text-align: justify;"><img src="{{context_path}}/content/resources/tumisu-smileys-5617876_1280.jpg" width="1280" height="853" alt="Evaluación" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><span class="custom-license">Pixabay License Content</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773429576718-zsj9ohkhr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para evaluar el trabajo del alumnado a lo largo de esta situación de aprendizaje se utilizarán diferentes instrumentos de evaluación. La idea es poder valorar no solo el resultado final, sino también el proceso de aprendizaje que siguen durante las actividades. De esta forma se puede obtener una información más completa sobre cómo están comprendiendo los contenidos y qué aspectos necesitan mejorar, además de poder ofrecerles orientaciones que les ayuden a seguir avanzando.</p>\n<p style=\"text-align: justify;\">A continuación se puede consultar dos instrumentos de evaluación que se van a emplear para evaluar al alumnado:</p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/15FoP-xKusEDdXyEwVHWpExKYodgFEKxNXITMXY_6pHE/edit?usp=sharing\">https://docs.google.com/document/d/15FoP-xKusEDdXyEwVHWpExKYodgFEKxNXITMXY_6pHE/edit?usp=sharing</a></p>\n<figure class=\"exe-figure position-center\" style=\"width: 1280px; text-align: justify;\"><img src=\"{{context_path}}/content/resources/tumisu-smileys-5617876_1280.jpg\" width=\"1280\" height=\"853\" alt=\"Evaluación\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Pixabay License Content</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mmtjb5h0-30bjbkx7j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mmtjb5h0-30bjbkx7j</odePageId>
+      <odeBlockId>block-1773685697073-kowwqzsos</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mmtjb5h0-30bjbkx7j</odePageId>
+          <odeBlockId>block-1773685697073-kowwqzsos</odeBlockId>
+          <odeIdeviceId>idevice-1773685697070-q8k7g7dvg</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">SdA - La Biosfera</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de aprendizaje dirigida al alumnado de 1º de ESO para la materia de Biología y Geología. Se centra en el estudio de la Biosfera. A lo largo de varias actividades, el alumnado trabajará para comprender cómo se organiza la vida en la Tierra. Como producto final, el alumnado elaborará un portfolio sobre diferentes células del cuerpo humano, en la que cada pareja investigará un tipo de célula y presentará sus características principales mediante texto, imágenes y una breve exposición oral al resto de la clase.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Pedro Basallote</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
